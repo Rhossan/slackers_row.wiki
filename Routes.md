@@ -1,5 +1,3 @@
-Routes
-
 routes :
   frontend
     /splashscreen
@@ -15,6 +13,8 @@ routes :
         adds the profile stuff to the right of the messages you are already on, like so https://app-academy.slack.com/messages/D9QS7CHHS/team/U9QS7CD36/ where team starts, and from now on going to any page will have that part of the query string like so, https://app-academy.slack.com/messages/C9QSLCQDT/team/U9QS7CD36/
         preferences, just creates a popup with information
         /messages will be in general automatically
+
+
 
 
 
@@ -42,3 +42,7 @@ API endpoints -
     GET api/reactions/:id get reaction by id (if user types in reaction name :fire)
   session
     usual sign in sign out
+
+
+
+Notes: channel and D.M are types, threads could be at very end..
